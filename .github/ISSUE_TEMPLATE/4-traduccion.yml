@@ -1,0 +1,41 @@
+name: "Traducción · Translation"
+description: "Traducir una clase o una cápsula, verificar una traducción o sumar un idioma. · Translate a class or a capsule, check a translation or add a language."
+title: "Traducción: "
+labels: ["traducción"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Las reglas están en [Idiomas](https://github.com/pathsto/app/blob/main/docs/idiomas.md) y en la sección «En dos idiomas» de la [guía de clases](https://github.com/pathsto/ciberseguridad/blob/main/COMO-ARMAR-UNA-CLASE.md). Se traduce desde el español, fiel, con las mismas fuentes. Quien verifica una traducción no puede ser quien la escribió.
+        The rules are in [Languages](https://github.com/pathsto/app/blob/main/docs/idiomas.md). Translate from Spanish, faithfully, with the same sources. The person who checks a translation cannot be the one who wrote it.
+  - type: dropdown
+    id: que
+    attributes:
+      label: "Qué querés hacer · What you want to do"
+      options:
+        - "Traducir · Translate"
+        - "Verificar una traducción que ya existe · Check an existing translation"
+        - "Poner al día una traducción vieja · Update an outdated translation"
+        - "Sumar un idioma nuevo · Add a new language"
+    validations:
+      required: true
+  - type: input
+    id: material
+    attributes:
+      label: "Clase, cápsula o archivo · Class, capsule or file"
+      placeholder: "tramos/intro-seguridad/clases/05-autenticacion"
+    validations:
+      required: true
+  - type: input
+    id: idioma
+    attributes:
+      label: "Idioma · Language"
+      description: "Código ISO 639-1. · ISO 639-1 code."
+      placeholder: "en"
+    validations:
+      required: true
+  - type: textarea
+    id: notas
+    attributes:
+      label: "Notas · Notes"
+      description: "Términos difíciles, quién puede revisar, dudas sobre el original. · Hard terms, who can review, questions about the original."
