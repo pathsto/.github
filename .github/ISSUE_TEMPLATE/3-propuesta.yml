@@ -1,0 +1,50 @@
+name: "Propuesta de clase o camino · Class or path proposal"
+description: "Querés escribir una clase o una cápsula, o sumar un camino nuevo. · You want to write a class or a capsule, or add a new path."
+title: "Propuesta: "
+labels: ["propuesta"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Una clase o una cápsula se propone en el repo de su camino o curso; un camino nuevo, en [pathsto/app](https://github.com/pathsto/app/issues), donde está la lista de caminos. Antes, mirá la guía: [cómo armar una clase](https://github.com/pathsto/ciberseguridad/blob/main/COMO-ARMAR-UNA-CLASE.md), [cómo escribir una cápsula](https://github.com/pathsto/capsulas-pensamiento/blob/main/COMO-ESCRIBIR-UNA-CAPSULA.md), [sumar un camino](https://github.com/pathsto/app#sumar-un-camino).
+        A class or a capsule is proposed in its path's or course's repository; a new path, in [pathsto/app](https://github.com/pathsto/app/issues), where the list of paths lives. Read the guide first (links above).
+  - type: dropdown
+    id: que
+    attributes:
+      label: "Qué proponés · What you propose"
+      options:
+        - "Una clase planeada · A planned class"
+        - "Una clase nueva, que no está en el plan · A new class not in the plan"
+        - "Una cápsula · A capsule"
+        - "Un laboratorio o un desafío · A lab or a challenge"
+        - "Un camino nuevo · A new path"
+    validations:
+      required: true
+  - type: textarea
+    id: objetivo
+    attributes:
+      label: "Qué va a poder hacer quien la estudie · What learners will be able to do"
+      description: "Con un verbo que se pueda observar: identificar, comprobar, explicar, diseñar. Para un camino, adónde lleva y sus tramos. · With an observable verb. For a path, where it leads and its tracks."
+    validations:
+      required: true
+  - type: textarea
+    id: fuentes
+    attributes:
+      label: "Fuentes · Sources"
+      description: "El material que existe y vas a usar, con link y licencia. Sin fuentes no hay clase. · Existing material you will use, with link and license. No sources, no class."
+    validations:
+      required: true
+  - type: textarea
+    id: practica
+    attributes:
+      label: "La práctica · The practice"
+      description: "Qué hace la persona a mano y cómo sabe si le salió. · What the learner does by hand and how they know they got it right."
+  - type: checkboxes
+    id: compromiso
+    attributes:
+      label: "Antes de empezar · Before you start"
+      options:
+        - label: "Leí la guía del repo. · I read the repository's guide."
+          required: true
+        - label: "Entiendo que va en español y en inglés, y que la traducción la verifica otra persona. · I understand it goes in Spanish and English, and someone else checks the translation."
+          required: true

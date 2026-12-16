@@ -1,0 +1,51 @@
+name: "Bug del sitio · Site bug"
+description: "Algo del sitio o de la API no anda como debería. · Something in the site or the API does not work as it should."
+title: "Bug: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Los errores del sitio y de la API van en [pathsto/app](https://github.com/pathsto/app/issues). Si lo que está mal es el texto de una clase o una cápsula, usá «Error en el contenido» en el repo de ese material.
+        Site and API bugs go to [pathsto/app](https://github.com/pathsto/app/issues). If the text of a class or a capsule is wrong, use «Content error» in that material's repository.
+
+        Si es una vulnerabilidad, no la cuentes acá: seguí la [política de seguridad](https://github.com/pathsto/.github/blob/main/SECURITY.md). · If it is a vulnerability, do not report it here: follow the [security policy](https://github.com/pathsto/.github/blob/main/SECURITY.md).
+  - type: input
+    id: pagina
+    attributes:
+      label: "Página · Page"
+      description: "La dirección donde pasa. · The address where it happens."
+      placeholder: "https://pathsto.org/ciberseguridad/tramos/intro-seguridad/01/"
+    validations:
+      required: true
+  - type: textarea
+    id: pasos
+    attributes:
+      label: "Cómo reproducirlo · Steps to reproduce"
+      description: "Qué hiciste, paso a paso. · What you did, step by step."
+      placeholder: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+  - type: textarea
+    id: esperado
+    attributes:
+      label: "Qué esperabas y qué pasó · Expected and actual result"
+      description: "Si hay un mensaje de error en la pantalla o en la consola del navegador, pegalo. · Paste any error shown on screen or in the browser console."
+    validations:
+      required: true
+  - type: input
+    id: entorno
+    attributes:
+      label: "Navegador y dispositivo · Browser and device"
+      placeholder: "Firefox 140, Android 15, celular · phone"
+  - type: dropdown
+    id: sesion
+    attributes:
+      label: "¿Habías entrado con tu mail? · Were you signed in?"
+      options:
+        - "No"
+        - "Sí · Yes"
+        - "No sé · Not sure"

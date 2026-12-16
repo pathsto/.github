@@ -1,0 +1,12 @@
+# Los issues en blanco quedan habilitados: el link «avisar un error» del sitio abre un issue con la página y el archivo ya escritos.
+blank_issues_enabled: true
+contact_links:
+  - name: "Cómo contribuir · How to contribute"
+    url: https://github.com/pathsto/.github/blob/main/CONTRIBUTING.md
+    about: "Por dónde empezar, cómo trabajar en tu máquina y qué reglas sigue el contenido. · Where to start, local setup and content rules."
+  - name: "Primeras tareas · First tasks"
+    url: https://github.com/pathsto/.github/blob/main/docs/primeras-tareas.md
+    about: "Tareas chicas y concretas para una primera contribución. · Small, concrete tasks for a first contribution."
+  - name: "Vulnerabilidades · Vulnerabilities"
+    url: https://github.com/pathsto/.github/blob/main/SECURITY.md
+    about: "No las publiques en un issue: usá el aviso privado. · Do not post them in an issue: report them privately."

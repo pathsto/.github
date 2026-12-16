@@ -1,0 +1,44 @@
+name: "Error en el contenido · Content error"
+description: "Un dato equivocado, una fuente que no dice eso, un link roto, una pregunta con la respuesta mal. · A wrong fact, a source that does not say that, a broken link, a question with the wrong answer."
+title: "Error en "
+labels: ["contenido"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Abrilo en el repo del material: el de su camino, [pathsto/base](https://github.com/pathsto/base/issues) para los tramos comunes o el del curso en cápsulas. Desde el sitio, el link «avisar un error» de cada página ya lleva al repo correcto.
+        Open it in the material's repository: its path's, [pathsto/base](https://github.com/pathsto/base/issues) for shared tracks, or the capsule course's. On the site, the «report an error» link of each page already goes to the right repository.
+  - type: input
+    id: pagina
+    attributes:
+      label: "Página o archivo · Page or file"
+      description: "La dirección en el sitio o la ruta del archivo en el repo. · The site address or the file path in the repository."
+      placeholder: "tramos/intro-seguridad/clases/03-riesgo/lectura-2.md"
+    validations:
+      required: true
+  - type: dropdown
+    id: tipo
+    attributes:
+      label: "Qué clase de error · Kind of error"
+      options:
+        - "Dato equivocado o sin fuente · Wrong or unsourced fact"
+        - "La fuente no dice lo que se le atribuye · The source does not say what is attributed to it"
+        - "Link roto o licencia mal indicada · Broken link or wrong license"
+        - "Pregunta o respuesta equivocada · Wrong question or answer"
+        - "Traducción que no coincide con el original · Translation does not match the original"
+        - "Errata, redacción confusa · Typo, unclear wording"
+        - "Otro · Other"
+    validations:
+      required: true
+  - type: textarea
+    id: que
+    attributes:
+      label: "Qué está mal · What is wrong"
+      description: "Citá el texto tal como está. · Quote the text as it is."
+    validations:
+      required: true
+  - type: textarea
+    id: como
+    attributes:
+      label: "Cómo debería ser, y de dónde lo sacás · What it should say, and your source"
+      description: "Si es un dato, el link a la fuente que lo respalda. · For a fact, the link to the source that supports it."
