@@ -41,11 +41,3 @@ body:
     attributes:
       label: "Navegador y dispositivo · Browser and device"
       placeholder: "Firefox 140, Android 15, celular · phone"
-  - type: dropdown
-    id: sesion
-    attributes:
-      label: "¿Habías entrado con tu mail? · Were you signed in?"
-      options:
-        - "No"
-        - "Sí · Yes"
-        - "No sé · Not sure"

@@ -24,14 +24,14 @@ body:
     id: objetivo
     attributes:
       label: "Qué va a poder hacer quien la estudie · What learners will be able to do"
-      description: "Con un verbo que se pueda observar: identificar, comprobar, explicar, diseñar. Para un camino, adónde lleva y sus tramos. · With an observable verb. For a path, where it leads and its tracks."
+      description: "Con un verbo que se pueda observar: identificar, comprobar, explicar, diseñar. Para un camino, adónde lleva y sus tramos. · With an observable verb. For a path, where it leads and its stages."
     validations:
       required: true
   - type: textarea
     id: fuentes
     attributes:
       label: "Fuentes · Sources"
-      description: "El material que existe y vas a usar, con link y licencia. Sin fuentes no hay clase. · Existing material you will use, with link and license. No sources, no class."
+      description: "El material que existe y vas a usar, con enlace y licencia. Sin fuentes no hay clase. · Existing material you will use, with link and license. No sources, no class."
     validations:
       required: true
   - type: textarea

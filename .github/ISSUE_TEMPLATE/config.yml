@@ -1,4 +1,4 @@
-# Los issues en blanco quedan habilitados: el link «avisar un error» del sitio abre un issue con la página y el archivo ya escritos.
+# Los issues en blanco quedan habilitados: el enlace «avisar un error» del sitio abre un issue con la página y el archivo ya escritos.
 blank_issues_enabled: true
 contact_links:
   - name: "Cómo contribuir · How to contribute"
