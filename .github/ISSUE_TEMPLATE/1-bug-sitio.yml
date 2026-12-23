@@ -44,7 +44,7 @@ body:
   - type: dropdown
     id: sesion
     attributes:
-      label: "¿Habías entrado con tu mail? · Were you signed in?"
+      label: "¿Habías entrado con tu correo? · Were you signed in?"
       options:
         - "No"
         - "Sí · Yes"

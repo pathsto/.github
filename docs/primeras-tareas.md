@@ -37,13 +37,13 @@ Antes de cualquiera: la [guía para contribuir](../CONTRIBUTING.md) explica cóm
 
 - **Repo:** [pathsto/base](https://github.com/pathsto/base)
 - **Qué hacer:** el validador avisa que `tramos/programacion/clases/01-cuatro-pasos/apertura.en.md` enlaza el artículo «Acertijo del puente y la antorcha» de la Wikipedia en español desde un archivo en inglés. Compará ese artículo con el de la Wikipedia en inglés sobre el mismo acertijo. Si dice lo mismo en lo que la clase usa (la consigna y los tiempos), cambiá el enlace y la atribución por el artículo en inglés. Si no, dejá el enlace y explicá en el issue qué cambia.
-- **Cómo saber que está bien:** `npm run validar -- ../base` ya no muestra ese aviso (o el issue explica por qué se queda), la atribución sigue diciendo autor, link, licencia y cambios, y el archivo en español no cambió.
+- **Cómo saber que está bien:** `npm run validar -- ../base` ya no muestra ese aviso (o el issue explica por qué se queda), la atribución sigue diciendo autor, enlace, licencia y cambios, y el archivo en español no cambió.
 - **Etiqueta:** `good first issue`, `traducción`
 
 ### 3. Verificar las fuentes de la clase 4 (ley y ética)
 
 - **Repo:** [pathsto/ciberseguridad](https://github.com/pathsto/ciberseguridad)
-- **Qué hacer:** en `tramos/intro-seguridad/recursos.json`, las fichas `penal-153-bis`, `ley-26388` y `limites-nist` tienen `"revisado": null`, y las cita la clase `04-ley-etica`. Para cada una: abrí el link, confirmá que el título, el autor, la licencia y el idioma de la ficha son los de la fuente, y buscá cada frase de la clase que se apoya en ella para confirmar que la fuente la dice. Si todo coincide, poné en `revisado` la fecha del día (`AAAA-MM-DD`). Si algo no coincide, no la marques: abrí un issue con «Error en el contenido».
+- **Qué hacer:** en `tramos/intro-seguridad/recursos.json`, las fichas `penal-153-bis`, `ley-26388` y `limites-nist` tienen `"revisado": null`, y las cita la clase `04-ley-etica`. Para cada una: abrí el enlace, confirmá que el título, el autor, la licencia y el idioma de la ficha son los de la fuente, y buscá cada frase de la clase que se apoya en ella para confirmar que la fuente la dice. Si todo coincide, poné en `revisado` la fecha del día (`AAAA-MM-DD`). Si algo no coincide, no la marques: abrí un issue con «Error en el contenido».
 - **Cómo saber que está bien:** el validador ya no avisa «todavía no lo revisó una persona» para esas fichas, y el pull request dice, para cada ficha, qué frase de la clase comprobaste y en qué parte de la fuente está.
 - **Etiqueta:** `good first issue`
 
@@ -120,8 +120,8 @@ Antes de cualquiera: la [guía para contribuir](../CONTRIBUTING.md) explica cóm
 ### 14. Que «avisar un error» abra el formulario de error en el contenido
 
 - **Repo:** [pathsto/app](https://github.com/pathsto/app)
-- **Qué hacer:** `linkError` en `site/src/lib/contenido.ts` arma un link a un issue en blanco con la página y el archivo en el cuerpo. La organización ahora tiene la plantilla «Error en el contenido» (`2-error-contenido.yml` en [pathsto/.github](https://github.com/pathsto/.github/tree/main/.github/ISSUE_TEMPLATE)), con los campos `pagina` y `que`. Cambiá el link para que abra esa plantilla con los campos ya cargados (`?template=2-error-contenido.yml&pagina=…`), y sumá una prueba de la función.
-- **Cómo saber que está bien:** desde una clase del sitio local, «avisar un error» abre en GitHub el formulario con la página y el archivo ya escritos; hay una prueba nueva que pasa; y un repo sin `repo` en su config sigue sin link.
+- **Qué hacer:** `linkError` en `site/src/lib/contenido.ts` arma un enlace a un issue en blanco con la página y el archivo en el cuerpo. La organización ahora tiene la plantilla «Error en el contenido» (`2-error-contenido.yml` en [pathsto/.github](https://github.com/pathsto/.github/tree/main/.github/ISSUE_TEMPLATE)), con los campos `pagina` y `que`. Cambiá el enlace para que abra esa plantilla con los campos ya cargados (`?template=2-error-contenido.yml&pagina=…`), y sumá una prueba de la función.
+- **Cómo saber que está bien:** desde una clase del sitio local, «avisar un error» abre en GitHub el formulario con la página y el archivo ya escritos; hay una prueba nueva que pasa; y un repo sin `repo` en su config sigue sin enlace.
 - **Etiqueta:** `help wanted`
 
 ### 15. Recorrer una unidad de cápsulas con teclado y lector de pantalla

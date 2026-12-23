@@ -6,7 +6,7 @@
 
 Paths To is a set of learning paths you can study on your own, for free, without an account. Each path lives in its own public GitHub repository, and the site at [pathsto.org](https://pathsto.org) reads those repositories and shows them one step at a time.
 
-A path is built like this: **path → track → class → step**. A path (for example, cybersecurity) is a sequence of tracks, with prerequisites between them. A track (for example, critical thinking) is a sequence of classes. A class is a sequence of steps, one screen each: a question to think about before reading, short readings with checks after each block, a hands-on exercise, a planted error to find, a self-assessment and a final deliverable. Tracks that serve several paths, such as programming or logic, live in a shared repository, and your progress in them counts in every path that uses them.
+A path is built like this: **path → stage → class → step**. A path (for example, cybersecurity) is a sequence of stages, with prerequisites between them. A stage (for example, critical thinking) is a sequence of classes. A class is a sequence of steps, one screen each: a question to think about before reading, short readings with checks after each block, a hands-on exercise, a planted error to find, a self-assessment and a final deliverable. Stages that serve several paths, such as programming or logic, live in a shared repository, and your progress in them counts in every path that uses them.
 
 There are also courses in capsules: one idea a day, two or three minutes to read, one or two questions to answer from memory, and a review question that comes back after a day, three days, a week and three weeks.
 
@@ -25,8 +25,8 @@ Good study material already exists, scattered and under open licenses. What is m
 | Repository | What it holds |
 |---|---|
 | [app](https://github.com/pathsto/app) | The site (Astro), the API (Hono), the JSON schemas and the validator that every content repository must pass. |
-| [ciberseguridad](https://github.com/pathsto/ciberseguridad) | The path *Cybersecurity for a world of agents*: its plan, tracks, classes, labs and challenges. |
-| [base](https://github.com/pathsto/base) | Shared tracks used by several paths: critical thinking, programming, logic and writing. |
+| [ciberseguridad](https://github.com/pathsto/ciberseguridad) | The path *Cybersecurity for a world of agents*: its plan, stages, classes, labs and challenges. |
+| [base](https://github.com/pathsto/base) | Shared stages used by several paths: critical thinking, programming, logic and writing. |
 | [capsulas-pensamiento](https://github.com/pathsto/capsulas-pensamiento) | *Critical thinking in capsules*: a pilot course, one idea a day with spaced review. |
 | [.github](https://github.com/pathsto/.github) | This profile, the contribution guide, the code of conduct and the issue templates shared by every repository. |
 
@@ -61,7 +61,7 @@ También hay cursos en cápsulas: una idea por día, que se lee en dos o tres mi
 El buen material para estudiar ya existe, disperso y con licencias abiertas. Lo que falta es un orden claro, práctica que haga pensar y una forma de saber si aprendiste de verdad. Paths To junta eso:
 
 - **Se mide por si la gente aprende de verdad.** Cada clase te pide recordar antes de releer, espacia los repasos en el tiempo y te devuelve enseguida si estabas bien y por qué. Leer no es la meta; poder hacerlo solo, sí.
-- **Hecho con material que existe y se cita.** Las clases adaptan o enlazan fuentes que existen y se pueden consultar, con autor, link y licencia. No se inventa nada: ni datos, ni cifras, ni citas sin fuente.
+- **Hecho con material que existe y se cita.** Las clases adaptan o enlazan fuentes que existen y se pueden consultar, con autor, enlace y licencia. No se inventa nada: ni datos, ni cifras, ni citas sin fuente.
 - **Sin IA dentro del sitio.** El sitio no genera, traduce, corrige ni responde nada con un modelo. Quien estudia puede usar su propio asistente cuando la actividad lo permite, y toda actividad se puede hacer sin pagar ni crear cuentas.
 - **Todo en español y en inglés.** Cada clase la escriben y la revisan personas, en los dos idiomas. Otros idiomas son bienvenidos.
 - **Abierto.** El contenido es CC BY-SA 4.0 y la app, MIT. Cualquiera puede proponer una clase, una corrección o una traducción por pull request.

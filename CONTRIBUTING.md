@@ -14,7 +14,7 @@ Thank you for wanting to help. Paths To is a set of open, free learning paths bu
 
 | You want to… | Where | Start with |
 |---|---|---|
-| Write or review a class of a path | The path's repository, e.g. [ciberseguridad](https://github.com/pathsto/ciberseguridad); shared tracks in [base](https://github.com/pathsto/base) | [How to build a class](https://github.com/pathsto/ciberseguridad/blob/main/COMO-ARMAR-UNA-CLASE.md) and [How to build a challenge](https://github.com/pathsto/ciberseguridad/blob/main/DESAFIOS.md) |
+| Write or review a class of a path | The path's repository, e.g. [ciberseguridad](https://github.com/pathsto/ciberseguridad); shared stages in [base](https://github.com/pathsto/base) | [How to build a class](https://github.com/pathsto/ciberseguridad/blob/main/COMO-ARMAR-UNA-CLASE.md) and [How to build a challenge](https://github.com/pathsto/ciberseguridad/blob/main/DESAFIOS.md) |
 | Write or review a capsule | [capsulas-pensamiento](https://github.com/pathsto/capsulas-pensamiento) | [How to write a capsule](https://github.com/pathsto/capsulas-pensamiento/blob/main/COMO-ESCRIBIR-UNA-CAPSULA.md) |
 | Translate, or check a translation | The repository of the material | [Languages](https://github.com/pathsto/app/blob/main/docs/idiomas.md) and the section «En dos idiomas» of the class guide |
 | Check sources | The repository of the material | [Where material comes from](https://github.com/pathsto/ciberseguridad/blob/main/COMO-ARMAR-UNA-CLASE.md#4-de-dónde-sale-el-material) |
@@ -69,7 +69,7 @@ These hold in every repository. The guides explain each one in detail.
 - **Spanish and English.** Spanish is the starting language; English is translated from it, faithfully, with the same sources. Each translation sits next to its original and records which version it comes from.
 - **No AI inside the site.** The site and the server do not use models, agents or paid APIs. Whoever studies may use their own assistant when an activity allows it, and every activity can be done in full without paying or creating an account.
 - **Practice comes first, by hand.** Classes ask for recall before rereading, spaced review and immediate feedback that explains. A class is judged by whether people learn from it.
-- **Do not change published ids** of a path, track, class, step, course, unit or capsule: people's progress is stored under them. When you change a class or a capsule, bump its `version`.
+- **Do not change published ids** of a path, stage, class, step, course, unit or capsule: people's progress is stored under them. When you change a class or a capsule, bump its `version`.
 - **You answer for what you propose**, whatever tools you used: every fact checked against its source, every translation read in full by you.
 
 ### Labels
@@ -109,7 +109,7 @@ Si no sabés por dónde empezar, la [lista de primeras tareas](https://github.co
 
 ### Antes de empezar
 
-1. **Buscá un issue**, o abrí uno con la plantilla que corresponda: error del sitio, error en el contenido, propuesta de clase o camino, traducción. Para una errata o un link roto podés ir directo al pull request.
+1. **Buscá un issue**, o abrí uno con la plantilla que corresponda: error del sitio, error en el contenido, propuesta de clase o camino, traducción. Para una errata o un enlace roto podés ir directo al pull request.
 2. **Avisá que lo tomás** con un comentario en el issue, así no hacen lo mismo dos personas. Si lo dejás, avisá también: lo puede seguir otra.
 3. **Que sea chico.** Una clase, una cápsula, una traducción o un arreglo por pull request se revisa más fácil y entra antes.
 
@@ -145,8 +145,8 @@ El validador tiene que terminar en `Contenido válido`. Los avisos no lo frenan:
 
 Valen en todos los repos. Las guías explican cada una en detalle.
 
-- **Hecho con material que existe y se cita.** Todo dato verificable (una fecha, una cifra, un incidente, una definición formal, un artículo de una ley) lleva una fuente que existe y se puede consultar, con autor, link y licencia. Si no encontrás la fuente, sacá el dato. No se inventa nada: ni datos, ni cifras, ni estudios, ni citas.
-- **Respetá las licencias.** Lo que es de dominio público, CC BY o CC BY-SA se puede adaptar con atribución; lo que tiene NC, ND o no tiene licencia abierta, solo se enlaza. La atribución va al final de cada sección que lo usa: autor, link, licencia y qué se cambió.
+- **Hecho con material que existe y se cita.** Todo dato verificable (una fecha, una cifra, un incidente, una definición formal, un artículo de una ley) lleva una fuente que existe y se puede consultar, con autor, enlace y licencia. Si no encontrás la fuente, sacá el dato. No se inventa nada: ni datos, ni cifras, ni estudios, ni citas.
+- **Respetá las licencias.** Lo que es de dominio público, CC BY o CC BY-SA se puede adaptar con atribución; lo que tiene NC, ND o no tiene licencia abierta, solo se enlaza. La atribución va al final de cada sección que lo usa: autor, enlace, licencia y qué se cambió.
 - **Los casos ficticios dicen que lo son**, donde aparecen, y no usan personas reales.
 - **Español e inglés.** El español es el idioma de partida; el inglés se traduce de él, fiel y con las mismas fuentes. Cada traducción va al lado de su original y anota de qué versión sale.
 - **Sin IA dentro del sitio.** El sitio y el servidor no usan modelos, agentes ni APIs pagas. Quien estudia puede usar su propio asistente cuando la actividad lo permite, y toda actividad se puede hacer completa sin pagar ni crear cuentas.
